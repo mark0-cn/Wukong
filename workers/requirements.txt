@@ -29,8 +29,9 @@ chardet==7.7.0 \
     --hash=sha256:feb66c96264e3e6a9ff0c7318ce0028800b6c18ad07c8000d2404a108d1ef767
 charset-normalizer==3.5.3 \
     --hash=sha256:e5e4785d8a0adeadfbdf75f4efc357911842674651cbafd7e97f69b11ec3cbc6
-claripy==9.2.101 \
-    --hash=sha256:630f4819588e69f4678ff49252437f7f7ed7c48ef16dccead81351a5ac30cb5d
+claripy==9.3.7 \
+    --hash=sha256:3c5b8575a2ba634afe9574f3e2bffc03e50c9fdf808e4216da04e3ede4299280 \
+    --hash=sha256:75c3e2ba16cdcbd5d664b8e8802460595cd06c49d56f30e8b53de8c3eb99f7bf
 cle==9.2.78 \
     --hash=sha256:6812df5b6700f101cac391057166b4050d458d20b7fe9375ab32264684c034e3
 colored-traceback==0.4.2 \
