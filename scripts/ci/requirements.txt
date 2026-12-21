@@ -1,4 +1,4 @@
 # CI documentation, release automation and Linux analysis tests; never part of worker runtime bundles.
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 mdurl==0.1.2
 pyelftools==0.33
